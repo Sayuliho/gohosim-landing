@@ -226,6 +226,7 @@ let photo=layer.querySelector('img'),zoom=moving?'scale('+(1.01+.07*e).toFixed(4
 if(photo){photo.style.objectPosition=small?(pos*100).toFixed(3)+'% 50%':'';photo.style.transform=zoom}
 fx.style.transform=zoom
 const cfg=small&&hpPics[i],tall=!!cfg;hero.classList.toggle('tall',tall)
+const want=tall?cfg.src:panoramas[i];if(photo&&photo.getAttribute('src')!==want)photo.src=want
 if(tall&&photo){photo.style.objectPosition=cfg.x+'% 100%';photo.style.transformOrigin=fx.style.transformOrigin=cfg.x+'% 100%';photo.style.transform=fx.style.transform='scale('+(moving?cfg.end+.22*(1-e):cfg.end).toFixed(4)+')'}
 else fx.style.transformOrigin=''
 let scale=Math.max(w/1086,h/362),ox=(w-1086*scale)*pos,oy=(h-362*scale)*.5
