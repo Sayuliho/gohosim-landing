@@ -32,6 +32,8 @@ nav svg,.quick svg{color:#008c88}nav>*{padding:10px 4px}nav>*:hover,.quick>*:hov
 
 #hero{isolation:isolate;background:#143453}.moving,.moving img,.moving canvas,.moving:after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.moving{overflow:hidden;border-radius:inherit;z-index:-1}.moving img{object-fit:cover;object-position:60% 50%}.moving:after{content:'';background:linear-gradient(90deg,#04192cd4,#051d2f64 53%,transparent 90%),linear-gradient(transparent 72%,#051d3277)}
 @media(max-width:650px){.moving img{object-position:68% 50%}.moving:after{background:linear-gradient(90deg,#04192cb5,#051d2f33),linear-gradient(transparent 64%,#051d3277)}}
+/* HP: foto jadi bagian atas kotak, teks di bawahnya */
+@media(max-width:650px){#hero#hero{padding:calc(62vw + 18px) 5% 24px;min-height:0;height:auto}#hero .moving{bottom:auto;height:62vw}#hero .moving:after{background:linear-gradient(transparent 70%,#143453)}#hero aside{position:absolute;top:calc(62vw - 40px);bottom:auto;left:5%}}
 
 .guides{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.guides details{padding:0 18px;border:1px solid #dbe7e7;border-radius:15px}.guides summary{border:0}.guides p{margin:0 0 12px}.guides a,#guide small,.storelink{color:#007674}.guides a{display:inline-block;margin-bottom:16px}#guide small{font-weight:700;letter-spacing:1.8px;font-size:11px}#guide h2{margin-top:6px}#guide>p{margin-top:8px}.storelink{display:block;text-align:center;padding:14px 0 2px;font-size:14px}
 @media(max-width:1050px){header nav{display:none}.quick{display:flex}}
@@ -189,7 +191,7 @@ let i=6,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,t=0,last
 const sin=Math.sin,cos=Math.cos,seed=n=>(sin(n*721.17)*43758.55%1+1)%1
 const pieces=Array.from({length:44},(_,n)=>Array.from({length:6},(_,k)=>seed(n*6+k+1)))
 function paint(){
-let w=hero.clientWidth,h=hero.clientHeight;if(!w||!h)return
+let w=layer.clientWidth,h=layer.clientHeight;if(!w||!h)return
 let r=Math.min(devicePixelRatio||1,w<650?1.25:1.6)
 if(fx.width!==Math.round(w*r)||fx.height!==Math.round(h*r)){fx.width=Math.round(w*r);fx.height=Math.round(h*r)}
 ctx.setTransform(r,0,0,r,0,0);ctx.clearRect(0,0,w,h)
