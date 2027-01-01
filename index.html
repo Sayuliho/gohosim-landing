@@ -7,7 +7,7 @@
 <meta property="og:type" content="website">
 <link rel=icon href="https://store.gohosim.com/icons/Icon-192.png">
 <link rel=preconnect href="https://store.gohosim.com">
-<link rel=preload as=image href="img/hero-australia.jpg">
+<link rel=preload as=image href="img/hero-australia-hp.jpg" media="(max-width:650px)"><link rel=preload as=image href="img/hero-australia.jpg" media="(min-width:651px)">
 <script>!function(e,t,n,c,o,a,f){e.fbq||(o=e.fbq=function(){o.callMethod?o.callMethod.apply(o,arguments):o.queue.push(arguments)},e._fbq||(e._fbq=o),o.push=o,o.loaded=!0,o.version="2.0",o.queue=[],(a=t.createElement(n)).async=!0,a.src="https://connect.facebook.net/en_US/fbevents.js",(f=t.getElementsByTagName(n)[0]).parentNode.insertBefore(a,f))}(window,document,"script"),fbq("init","1145695235133788"),fbq("track","PageView")</script>
 <script>window.posthog=window.posthog||[];if(!posthog.__SV){posthog._i=[["phc_pvu6GvAQASCRseXCHFakvyxABaKgZQR88FPzVBrmbgdw",{api_host:"https://us.i.posthog.com",disable_session_recording:true},"posthog"]];posthog.__SV=1;var p=document.createElement("script");p.async=true;p.src="https://us-assets.i.posthog.com/static/array.js";document.head.appendChild(p)}</script>
 <style>
@@ -32,12 +32,11 @@ nav svg,.quick svg{color:#008c88}nav>*{padding:10px 4px}nav>*:hover,.quick>*:hov
 
 #hero{isolation:isolate;background:#143453}.moving,.moving img,.moving canvas,.moving:after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.moving{overflow:hidden;border-radius:inherit;z-index:-1}.moving img{object-fit:cover;object-position:60% 50%}.moving:after{content:'';background:linear-gradient(90deg,#04192cd4,#051d2f64 53%,transparent 90%),linear-gradient(transparent 72%,#051d3277)}
 @media(max-width:650px){.moving img{object-position:68% 50%}.moving:after{background:linear-gradient(90deg,#04192cb5,#051d2f33),linear-gradient(transparent 64%,#051d3277)}}
-/* HP: foto jadi bagian atas kotak, teks di bawahnya */
-@media(max-width:650px){#hero#hero{padding:calc(62vw + 18px) 5% 24px;min-height:0;height:auto}#hero .moving{bottom:auto;height:62vw}#hero .moving:after{background:linear-gradient(transparent 70%,#143453)}#hero aside{position:absolute;top:calc(62vw - 40px);bottom:auto;left:5%}}
 
 .guides{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.guides details{padding:0 18px;border:1px solid #dbe7e7;border-radius:15px}.guides summary{border:0}.guides p{margin:0 0 12px}.guides a,#guide small,.storelink{color:#007674}.guides a{display:inline-block;margin-bottom:16px}#guide small{font-weight:700;letter-spacing:1.8px;font-size:11px}#guide h2{margin-top:6px}#guide>p{margin-top:8px}.storelink{display:block;text-align:center;padding:14px 0 2px;font-size:14px}
 @media(max-width:1050px){header nav{display:none}.quick{display:flex}}
 @media(max-width:650px){.guides{grid-template-columns:1fr}#hero h1{font-size:clamp(28px,7.45vw,44px);line-height:1.14}#hero{padding:90px 5% 94px}#hero input{font-size:16px;width:100%}#hero form button{font-size:14px;padding:13px 14px}#hero form{gap:4px}.quick>*{font-size:12px}.shop .opts button{min-height:45px}.shop .pill{min-height:49px}dialog.shop{padding-bottom:calc(26px + env(safe-area-inset-bottom))}.shop>button:first-child{width:42px;height:42px;position:sticky;top:0;background:white;border-radius:50%;z-index:3}.shop .steps{padding-top:9px;font-size:11px}.shop .row.total{font-size:19px}#hint{width:90%;max-height:230px;overflow:auto}#guide h2{font-size:23px}.card img{aspect-ratio:1.4}.quick{padding:15px 0}#dest{padding-top:22px}}
+@media(max-width:650px){#hero#hero.tall{padding:30px 5% 225px}#hero.tall .moving:after{background:linear-gradient(#04192c40,#04192c00 55%,#04192c00 82%,#051d3299)}}
 </style>
 <header id=top8><div class=brand><img alt="" src="img/logo-ikon.webp"><img alt="GohoSIM" src="img/logo-teks.webp"></div><nav><a href="#dest"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></svg>Destinasi</a><a href="#cara"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"/></svg>Panduan eSIM</a><a href="#guide">Travel Guide</a></nav><button class=pill onclick="hp()" style="visibility:hidden"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18.5h2M9 10l2 2 4-4"/></svg>Cek Perangkat</button></header>
 <main id=hero><div class=tag>TRAVEL MORE. STAY CONNECTED.</div><h1>Jelajahi <span id=place>Jepang</span><br>dengan eSIM.</h1><p>Pilih paket sebelum berangkat. Terhubung saat tiba.</p>
@@ -190,6 +189,16 @@ const panoramas=pics.concat(["img/hero-vietnam.jpg","img/hero-thailand.jpg","img
 let i=6,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,t=0,last=0,elapsed=0,visible=true
 const sin=Math.sin,cos=Math.cos,seed=n=>(sin(n*721.17)*43758.55%1+1)%1
 const pieces=Array.from({length:44},(_,n)=>Array.from({length:6},(_,k)=>seed(n*6+k+1)))
+// foto tegak khusus HP: posisi mendatar (x) dan ukuran akhir zoom (end)
+const hpPics={
+0:{src:'img/hero-jepang-hp.jpg',x:55,end:1.4},
+1:{src:'img/hero-singapura-hp.jpg',x:65,end:1.25,water:.863},
+2:{src:'img/hero-korea-hp.jpg',x:52,end:1.15},
+3:{src:'img/hero-china-hp.jpg',x:55,end:1.3,bird:.66},
+4:{src:'img/hero-vietnam-hp.jpg',x:60,end:1.2,bird:.68,white:true},
+5:{src:'img/hero-thailand-hp.jpg',x:53,end:1.3,water:.885},
+6:{src:'img/hero-australia-hp.jpg',x:55,end:1.12,water:.855,bird:.62}}
+const dur=()=>innerWidth<=650?14:8
 function paint(){
 let w=layer.clientWidth,h=layer.clientHeight;if(!w||!h)return
 let r=Math.min(devicePixelRatio||1,w<650?1.25:1.6)
@@ -208,39 +217,50 @@ ctx.fill();ctx.restore()
 }}
 if(i===3){
 ctx.save()
-for(let n=0;n<16;n++){let x=w*((seed(n+8)+t*.023)%1),y=h*(.41+.09*sin(n*5+t*.17));ctx.save();ctx.translate(x,y);ctx.scale(w*.24,h*.084);let mist=ctx.createRadialGradient(0,0,0,0,0,1);mist.addColorStop(0,'#ffe8bf3b');mist.addColorStop(1,'#ffe8bf00');ctx.fillStyle=mist;ctx.fillRect(-1,-1,2,2);ctx.restore()}
+if(innerWidth<=650)ctx.globalAlpha=.4
+for(let n=0;n<16;n++){let x=w*((seed(n+8)+t*.023)%1),y=h*((innerWidth<=650&&hpPics[i]?.86:.41)+.09*sin(n*5+t*.17));ctx.save();ctx.translate(x,y);ctx.scale(w*.24,h*.084);let mist=ctx.createRadialGradient(0,0,0,0,0,1);mist.addColorStop(0,'#ffe8bf3b');mist.addColorStop(1,'#ffe8bf00');ctx.fillStyle=mist;ctx.fillRect(-1,-1,2,2);ctx.restore()}
 ctx.restore()}
-let scale=Math.max(w/1086,h/362),ox=(w-1086*scale)*(innerWidth<=650?.68:.60),oy=(h-362*scale)*.5
+// HP: gerak sinematik (geser sangat pelan + zoom halus); foto dan animasi bergerak bersama
+let small=innerWidth<=650,moving=small&&(playing||elapsed>0),k=Math.min(1,elapsed/dur()),e=.5-.5*cos(Math.PI*k),pos=!small?.60:moving?.48+.24*e:.68
+let photo=layer.querySelector('img'),zoom=moving?'scale('+(1.01+.07*e).toFixed(4)+')':''
+if(photo){photo.style.objectPosition=small?(pos*100).toFixed(3)+'% 50%':'';photo.style.transform=zoom}
+fx.style.transform=zoom
+const cfg=small&&hpPics[i],tall=!!cfg;hero.classList.toggle('tall',tall)
+if(tall&&photo){photo.style.objectPosition=cfg.x+'% 100%';photo.style.transformOrigin=fx.style.transformOrigin=cfg.x+'% 100%';photo.style.transform=fx.style.transform='scale('+(moving?cfg.end+.22*(1-e):cfg.end).toFixed(4)+')'}
+else fx.style.transformOrigin=''
+let scale=Math.max(w/1086,h/362),ox=(w-1086*scale)*pos,oy=(h-362*scale)*.5
 if(i===1){
-ctx.save();ctx.translate(ox,oy);ctx.scale(scale,scale);ctx.globalCompositeOperation='screen'
+let ts=Math.max(w/1122,h/1402),d=tall?2.4:1
+ctx.save();if(tall){ctx.translate((w-1122*ts)*cfg.x/100,h-1402*ts);ctx.scale(ts,ts)}else{ctx.translate(ox,oy);ctx.scale(scale,scale)}ctx.globalCompositeOperation='screen'
 let towers=[[754,816,118,240],[853,916,106,238],[957,1025,88,216],[377,389,234,281],[410,423,243,281],[449,466,231,280],[476,488,211,276],[530,544,235,278]]
+if(tall)towers=[[640,702,1032,1158],[731,800,1016,1158],[826,898,998,1142],[274,288,1155,1192],[295,310,1143,1192],[362,380,1138,1190],[387,402,1115,1190],[410,423,1137,1190],[436,455,1140,1190]]
 for(let [l,right,top,base] of towers){
 for(let k=0;k<(l>600?84:12);k++){
 let id=l+k*17,frac=seed(id),x=l+(l>600?7:3)+Math.floor((right-l-(l>600?14:6))*frac/4)*4,y=top+Math.round(seed(id+1)*(base-top)/6)*6-6*frac
 let a=.5+.5*sin(t*(1.45+seed(id+4)*2.4)+id*11)
 ctx.globalAlpha=.12+.88*a*a;ctx.fillStyle=k%5?'#ffce69':'#b9efff'
-ctx.fillRect(x-1,y-1,3,3.6)
-if(a>.67){ctx.globalAlpha=(a-.67)*.64;ctx.fillRect(x-3,y-3,7,7)}
+ctx.fillRect(x-1,y-1,3*d,3.6*d)
+if(a>.67){ctx.globalAlpha=(a-.67)*.64;ctx.fillRect(x-3,y-3,7*d,7*d)}
 }}
-for(let [x,y] of [[773,94],[913,73],[1006,47],[481,204],[544,228]]){
-ctx.globalAlpha=Math.pow(.5+.5*cos(t*3.5+x),5);ctx.fillStyle='#ff3623';ctx.shadowColor='#ff2800';ctx.shadowBlur=8;ctx.beginPath();ctx.arc(x,y,2,0,7);ctx.fill()}
+for(let [x,y] of tall?[[394,1114],[667,1004],[865,968],[908,975]]:[[773,94],[913,73],[1006,47],[481,204],[544,228]]){
+ctx.globalAlpha=Math.pow(.5+.5*cos(t*3.5+x),5);ctx.fillStyle='#ff3623';ctx.shadowColor='#ff2800';ctx.shadowBlur=8;ctx.beginPath();ctx.arc(x,y,2*d,0,7);ctx.fill()}
 ctx.shadowBlur=0
-for(let n=0;n<4;n++){let x=766+76*n,y=246-7*n,end=x+165*sin(t*.69+n*.55)-55;let ray=ctx.createLinearGradient(x,y,end,0);ray.addColorStop(0,'#86dfff66');ray.addColorStop(1,'#82edff00');ctx.globalAlpha=.68;ctx.fillStyle=ray;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(end-10,0);ctx.lineTo(end+10,0);ctx.fill()}
+for(let n=0;n<4;n++){let x=tall?672+68*n:766+76*n,y=tall?1004-12*n:246-7*n,top=tall?720:0,end=x+165*sin(t*.69+n*.55)-55;let ray=ctx.createLinearGradient(x,y,end,top);ray.addColorStop(0,'#86dfff66');ray.addColorStop(1,'#82edff00');ctx.globalAlpha=.68;ctx.fillStyle=ray;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(end-10,top);ctx.lineTo(end+10,top);ctx.fill()}
 ctx.restore()}
 if(i===3||i===4||i===6){
 let gull=i===6, flock=gull?5:i===3?7:4
 for(let n=0;n<flock;n++){
-let u=elapsed/8,span=(gull?21:16)*(1-.095*n)*Math.min(1.2,w/850+.39)
+let u=elapsed/dur(),span=(gull||tall?21:16)*(1-.095*n)*Math.min(1.2,w/850+.39)
 let x=w*((gull?.81:i===3?.61:.85)-u*(gull?.47:i===3?.35:.49)+(i===3?.028:.041)*n+.012*sin(n+t))
-let y=h*((gull?.095:i===3?.078:.108)+(i===3?.019:.026)*n+.036*sin(t*.92+n*.64)+.038*u)
+let y=h*((tall?cfg.bird:gull?.095:i===3?.078:.108)+(i===3?.019:.026)*n+.036*sin(t*.92+n*.64)+.038*u)
 let phase=t*(4.5+n*.24)+2*n, flap=(.35+.65*Math.pow(.5+.5*sin(t*1.8+n),2))*sin(phase)
 ctx.save();ctx.translate(x,y);ctx.rotate(.12*sin(t*1.2+n));ctx.scale(span,span);ctx.globalAlpha=.96-.048*n
-ctx.fillStyle=gull?'#fffcf1':'#243240';ctx.strokeStyle=gull?'#34475a99':'#18233788';ctx.lineWidth=.044
+ctx.fillStyle=gull||(tall&&cfg.white)?'#fffcf1':'#243240';ctx.strokeStyle=gull||(tall&&cfg.white)?'#34475a99':'#18233788';ctx.lineWidth=.044
 for(let side of [-1,1]){
 ctx.save();ctx.scale(side,1);ctx.beginPath();ctx.moveTo(0,.04);ctx.quadraticCurveTo(.29,-.22-.29*flap,.51,-.16-.33*flap);ctx.quadraticCurveTo(.76,-.1-.49*flap,1,-.14-.74*flap);ctx.quadraticCurveTo(.61,.10-.43*flap,.43,-.036-.26*flap);ctx.quadraticCurveTo(.27,-.09-.19*flap,.02,.145);ctx.closePath();ctx.fill();ctx.stroke();ctx.restore()}
 ctx.beginPath();ctx.ellipse(0,.08,.095,.14,-.43,0,7);ctx.fill();ctx.restore()}}
 if([1,4,5,6].includes(i)){
-let water=[0,308,0,0,298,290,298][i]*scale+oy
+let water=tall?h*(cfg.water||.85):[0,308,0,0,298,290,298][i]*scale+oy
 ctx.save();ctx.globalCompositeOperation='screen'
 for(let n=0;n<380;n++){let depth=seed(n+707),phase=n*7+t*(1.7+seed(n+823)*2.7),x=seed(n+40)*w+sin(t+n)*8,y=water+(h-water)*depth+sin(phase)*1.8
 let sparkle=Math.pow(.5+.5*cos(phase+2*sin(t*1.5+n)),3)
@@ -259,16 +279,16 @@ ctx.restore()}
 }
 function slide(n){
 i=(i+n+7)%7;elapsed=0;t=0
-let img=new Image();img.alt='';img.decoding="async";img.src=panoramas[i];let old=layer.querySelector('img');layer.prepend(img)
-if(old){if(playing){let fade=old.animate([{opacity:1},{opacity:0}],{duration:950,fill:'forwards'});fade.onfinish=()=>old.remove()}else old.remove()}
+let img=new Image();img.alt='';img.decoding="async";img.src=innerWidth<=650&&hpPics[i]?hpPics[i].src:panoramas[i];let old=layer.querySelector('img');layer.prepend(img)
+if(old){if(playing){let fade=old.animate([{opacity:1},{opacity:0}],{duration:innerWidth<=650?2200:950,easing:'ease-in-out',fill:'forwards'});fade.onfinish=()=>old.remove()}else old.remove()}
 place.textContent=countries93[i];loc.textContent=towns93[i]+', '+countries93[i];paint()
 }
-function tick(now){if(!playing||document.hidden||!visible||d.open||document.activeElement===q||hint.innerHTML.length>0){last=now;return}if(now-last<32)return;let dt=Math.min(.08,(now-last)/1000);last=now;t+=dt;elapsed+=dt;if(elapsed>8&&document.activeElement!==q)slide(1);else paint()}
+function tick(now){if(!playing||document.hidden||!visible||d.open||document.activeElement===q||hint.innerHTML.length>0){last=now;return}if(now-last<32)return;let dt=Math.min(.08,(now-last)/1000);last=now;t+=dt;elapsed+=dt;if(elapsed>dur()&&document.activeElement!==q)slide(1);else paint()}
 function toggleMotion(){playing=!playing;pause.dataset.stop=playing?'no':'yes';pause.textContent=playing?'Jeda':'Putar';elapsed=0}
 pause.textContent=playing?'Jeda':'Putar'
 new IntersectionObserver(entries=>visible=entries[0].isIntersecting).observe(hero)
 new ResizeObserver(paint).observe(hero)
-slide(0);setInterval(()=>tick(performance.now()),matchMedia("(max-width:650px)").matches?42:34)
+slide(0);setInterval(()=>tick(performance.now()),34)
 
 
 const photos=["img/kartu-jepang.webp","img/kartu-singapura.webp","img/kartu-korea.webp","img/kartu-china.webp"],flags=["<svg viewBox=\"0 0 36 24\" aria-hidden=\"true\"><circle cx=\"18\" cy=\"12\" r=\"7\" fill=\"#bd0035\"/></svg>","<svg viewBox=\"0 0 36 24\" aria-hidden=\"true\"><path fill=\"#ed2939\" d=\"M0 0H36V12H0Z\"/><circle cx=\"8\" cy=\"6\" r=\"5\" fill=\"white\"/><circle cx=\"10\" cy=\"6\" r=\"4.4\" fill=\"#ed2939\"/><text x=\"8\" y=\"8\" fill=\"white\" font-size=\"6\">★</text></svg>","<svg viewBox=\"0 0 36 24\" aria-hidden=\"true\"><circle cx=\"18\" cy=\"12\" r=\"6\" fill=\"#cd2e3a\"/><path fill=\"#0047a0\" d=\"M12 12a3 3 0 0 0 6 0a3 3 0 0 1 6 0a6 6 0 0 1-12 0\"/><path stroke=\"black\" stroke-width=\"3\" d=\"M6 8l4-5m16 0 4 5M6 16l4 5m16 0 4-5\"/></svg>","<svg viewBox=\"0 0 36 24\" aria-hidden=\"true\"><path fill=\"#dc2028\" d=\"M0 0H36V24H0Z\"/><text x=\"3\" y=\"12\" font-size=\"11\" fill=\"gold\">★</text><path stroke=\"gold\" stroke-width=\"2\" d=\"M14 3h1m2 4h1m-1 4h1m-4 4h1\"/></svg>"]
